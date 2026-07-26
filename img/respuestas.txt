@@ -1,0 +1,23 @@
+1. ¿Cuál es la diferencia entre <head> y <header>?
+Mientras que header es el texto al incio de la página, estilo su encabezado, head define la metadata y título de la página.
+
+2. ¿Cuál es la diferencia entre <title> y <h1>?
+Las etiquetas h por defecto cambian el tamaño y estilo de letra para simular un titulo, subtitulo, etc, mientras que un title es literalmente el nombre de la pestaña sobre la cual se abre la página web.
+
+3. ¿Por qué es importante el atributo alt?
+En caso de no cargar la imagen, al menos tener una referencia del tipo de imagen que se debería de cargar.
+
+4. ¿Qué función cumple la etiqueta <nav>?
+Genera la estructura para crear un menú horizontal por defecto, claro que esto es mejorable con css.
+
+5. ¿Por qué se recomienda utilizar etiquetas semánticas?
+Legibilidad del código. Facilitan la interpretación de la función de cada elemento, ademas que etiquetas como h, nav o a añaden características especiales por default para el tipo de uso al cual están destinadas.
+
+6. ¿Qué sucede si la ruta de la imagen es incorrecta?
+Se mostrará el alt y una imagen de  archivo corrupto.
+
+7. ¿Por qué el archivo principal se llama normalmente index.html?
+Esto es un estándar, facilita la legibilidad del proyecto para otros programadores así como es de utilidad para algunos servicios de levantamiento de páginas web como Hostinguer, ya que estos en su configuración base tienen buscar el archivo index.html, aunque claro, esto es configurable al menos en hostinguer.
+
+8. ¿HTML es un lenguaje de programación? Justifique su respuesta.
+Noup, es un lenguaje de enmarcado o de etiquetas, ya que no utiliza una lógica de objetos o secuencial, realmente no ejecuta ningún proceso como tal, únicamente define elementos de una página web dentro de etiquetas.
